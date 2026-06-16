@@ -569,4 +569,4 @@ def api_timetable():
     } for t in timetables])
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run()
